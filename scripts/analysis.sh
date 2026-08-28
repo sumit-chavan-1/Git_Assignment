@@ -15,3 +15,5 @@ fi
 
 
 find "$DIR" -print
+
+echo "all subdirectories and files are listed"
