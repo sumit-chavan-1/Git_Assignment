@@ -15,3 +15,5 @@ fi
 
 
 find "$DIR" -print
+
+echo "This is the final output"
