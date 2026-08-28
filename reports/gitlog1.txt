@@ -1,0 +1,37 @@
+commit bd7cc71e267cd7092af73e23ef1e5d6b420a8aae
+Merge: d19cf4f 8ae8958
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:29:22 2026 +0530
+
+    Merge branch 'version2'
+    to master branch
+
+commit d19cf4fe8a21cf5589c58855516314c3f17dae28
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:28:15 2026 +0530
+
+    3 way commit
+
+commit 8ae89589043d9477599a34ae8505c21c98632f89
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:26:29 2026 +0530
+
+    trying for a 3 way merge
+
+commit b8483f5f64d117f7c1a2fdf8c1a3250279bea1a2
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:23:31 2026 +0530
+
+    Commiting version 2
+
+commit facedc1593e19113194757c0a296bba3f498f3ba
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:18:42 2026 +0530
+
+    The files are created
+
+commit a4a27f61be65abad54cb3df040cb1533be8c22b6
+Author: Sumit <sumitsudarshanchavan314@gmail.com>
+Date:   Fri Aug 28 15:02:49 2026 +0530
+
+    INitial commit
