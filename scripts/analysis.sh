@@ -16,4 +16,8 @@ fi
 
 find "$DIR" -print
 
+<<<<<<< HEAD
 echo "This is the final output"
+=======
+echo "all subdirectories and files are listed"
+>>>>>>> version2
