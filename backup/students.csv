@@ -1,4 +1,4 @@
-name,dept,score,attendance,student_result
+name,department,score,attendance,student_result
 ghishu,CSE,88.0,95.0,pass
 yamuna,EE,72.0,88.0,pass
 
