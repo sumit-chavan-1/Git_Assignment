@@ -1,0 +1,12 @@
+name,dept,score,attendance,student_result
+ghishu,CSE,88.0,95.0,pass
+yamuna,EE,72.0,88.0,pass
+
+
+sohum,CSE,91.0,,Pass
+
+Sunil,EE,55.0,78.0,Fail
+
+sakina,ME,65.0,90.0,Pass 
+Periyar,CSE,,92.0,fail
+ramesh,EE,23,89,fail
